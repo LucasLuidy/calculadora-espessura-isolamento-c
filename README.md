@@ -10,10 +10,10 @@ O programa estima o ponto de orvalho a partir da temperatura do ar e da umidade 
 Com o GCC instalado, rode os comandos abaixo no terminal.
 
 ```js
-git clone https://github.com/LucasLuidy/calculadora-espessura-isolamento-c.git
-cd calculadora-espessura-isolamento-c
-gcc main.c -o calculadora -lm
-./calculadora
+  git clone https://github.com/LucasLuidy/calculadora-espessura-isolamento-c.git
+  cd calculadora-espessura-isolamento-c
+  gcc main.c -o calculadora -lm
+  ./calculadora
 ```
 
 A opção -lm vincula a biblioteca matemática usada pela função pow().
@@ -31,7 +31,7 @@ Digite os valores na ordem da tabela. Use ponto para separar as casas decimais.
 | Coeficiente de convecção externo | W/(m²·K) | `15` |
 
 ```js
-Espessura do material isolante: 3.81 mm
+  Espessura do material isolante: 3.81 mm
 ```
 
 ### Limites do cálculo
