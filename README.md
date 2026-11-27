@@ -2,7 +2,7 @@
 Programa de terminal que estima a espessura de isolamento necessária para evitar condensação na superfície externa de um meio refrigerado. O resultado é exibido em milímetros.
 
 ### Sobre a atividade
-O projeto foi desenvolvido em **2023** para a disciplina de **Algoritmos e Estruturas de Dados I**, no **IFNMG Campus Salinas**. O exercício pedia duas implementações do mesmo cálculo, uma em **C** e outra em **Python**. [Ver a versão em Python](https://github.com/LucasLuidy/IFNMG-Calculadora-de-Espessura-de-Material-Isolante)
+O projeto foi desenvolvido em **2023** para a disciplina de **Algoritmos e Estruturas de Dados I**, no **IFNMG Campus Salinas**. O exercício pedia duas implementações do mesmo cálculo, uma em **C** e outra em **Python**. [Ver a versão em Python](https://github.com/LucasLuidy/calculadora-espessura-isolamento-python)
 
 O programa estima o ponto de orvalho a partir da temperatura do ar e da umidade relativa. Depois, usa esse valor junto com a temperatura do meio refrigerado, a condutividade do isolante e os coeficientes de convecção para calcular a espessura.
 
