@@ -10,8 +10,8 @@ O programa estima o ponto de orvalho a partir da temperatura do ar e da umidade 
 Com o GCC instalado, rode os comandos abaixo no terminal.
 
 ```js
-git clone https://github.com/LucasLuidy/IFNMG-Calculadora-de-Espessura-de-Material-Isolante-em-C.git
-cd IFNMG-Calculadora-de-Espessura-de-Material-Isolante-em-C
+git clone https://github.com/LucasLuidy/calculadora-espessura-isolamento-c.git
+cd calculadora-espessura-isolamento-c
 gcc main.c -o calculadora -lm
 ./calculadora
 ```
